@@ -1,0 +1,48 @@
+/* ===== ყველა ელემენტი ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf3e0;
+    margin: 0;
+}
+
+/* ===== header ===== */
+header {
+    background-color: #4b2e1e;
+    color: white;
+    padding: 20px 40px;
+}
+
+.meta {
+    color: #e8d5b7;
+}
+
+/* ===== main ===== */
+main {
+    padding: 20px 40px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #d9c5a8;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #4b2e1e;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* ===== footer ===== */
+footer {
+    text-align: center;
+    color: gray;
+}
