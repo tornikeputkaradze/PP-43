@@ -1,11 +1,9 @@
-# ===== მისალმების ბარათი =====
-# გაშვება:  streamlit run ex1_greeting.py
 import streamlit as st
 
 st.title("👋 მისალმების ბარათი")
 
 name = st.text_input("სახელი")
-age = st.number_input("ასაკი", min_value=1, max_value=120, value=20, step=1)
+age = st.number_input("ასაკი", min_value=1, max_value=120, value=20)
 city = st.selectbox("ქალაქი", ["თბილისი", "ბათუმი", "ქუთაისი", "რუსთავი"])
 
 if st.button("მისალმება"):
