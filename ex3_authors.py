@@ -1,5 +1,3 @@
-# ===== ლექცია 36 — ავტორები და წიგნები: One-to-Many =====
-# გაშვებამდე: pip install sqlalchemy psycopg2-binary; ბაზა lesson36 უნდა არსებობდეს
 from sqlalchemy import ForeignKey, String, create_engine, select
 from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column, relationship
 
@@ -65,7 +63,6 @@ with Session(engine) as session:
     gamsaxurdia = Author(name="კონსტანტინე გამსახურდია")
     javaxisvili = Author(name="მიხეილ ჯავახიშვილი")
 
-    # author_id-ს ხელით არ ვწერთ — კავშირს relationship-ით ვამყარებთ
     Book(title="დათა თუთაშხია", year=1975, author=amirejibi)
     Book(title="გორა მბორგალი", year=1994, author=amirejibi)
     Book(title="მთვარის მოტაცება", year=1935, author=gamsaxurdia)
@@ -77,7 +74,6 @@ with Session(engine) as session:
     print_report(session)
     print("ამირეჯიბი:", books_of(session, "ჭაბუა ამირეჯიბი"))
 
-    # შეცდომის გასწორება — ერთი მინიჭებით
     jaqo = session.scalars(select(Book).where(Book.title == "ჯაყოს ხიზნები")).first()
     jaqo.author = session.scalars(
         select(Author).where(Author.name == "მიხეილ ჯავახიშვილი")
