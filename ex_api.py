@@ -17,6 +17,8 @@ def about_me():
     }
 
 
+# /square/abc-ის შედეგი: 422; loc = ["path", "number"];
+# msg = "Input should be a valid integer, unable to parse string as an integer"
 @app.get("/square/{number}")
 def square(number: int):
     return {"number": number, "square": number * number}
